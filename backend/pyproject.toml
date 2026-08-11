@@ -1,0 +1,18 @@
+[project]
+name = "develop-text-backend"
+version = "0.1.0"
+description = "Backend for the develop-text POC"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.141.1",
+    "uvicorn>=0.52.1",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[dependency-groups]
+dev = [
+    "httpx2>=2.9.1",
+    "pytest>=9.1.1",
+]
